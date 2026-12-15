@@ -10,7 +10,7 @@ import { useBlogPost } from '@docusaurus/plugin-content-blog/client';
  *
  */
 const TWIKOO_ENV_ID = 'https://tallk.little-data.top';
-const TWIKOO_CDN = 'https://registry.npmmirror.com/twikoo/2.0.17/files/dist/twikoo.min.js';
+const TWIKOO_CDN = 'https://registry.npmmirror.com/twikoo/2.0.20/files/dist/twikoo.min.js';
 const TWIKOO_SCRIPT_ID = 'twikoo-cdn-script';
 
 /**
@@ -20,7 +20,7 @@ const TWIKOO_SCRIPT_ID = 'twikoo-cdn-script';
  * 但缺少 auto-render 扩展，所以这里优先加载本地扩展，失败再回退到 CDN。
  */
 const KATEX_LOCAL_AUTO_RENDER = '/katex/contrib/auto-render.min.js';
-const KATEX_DEFAULT_VERSION = '0.18.9';
+const KATEX_DEFAULT_VERSION = '0.19.1';
 const KATEX_DELIMITERS = [
   { left: '$$', right: '$$', display: true },
   { left: '$', right: '$', display: false },
