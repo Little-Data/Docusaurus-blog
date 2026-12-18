@@ -39,7 +39,9 @@ const config = {
   plugins: [
     './plugins/quiz-plugin',
     './plugins/image-viewer',
-    './plugins/toc-mobile'
+    './plugins/toc-mobile',
+    './plugins/docusaurus-plugin-file-tree',
+    './plugins/docusaurus-plugin-steps'
   ],
   presets: [
     [
